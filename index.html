@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Saachi 🌹</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap');
+
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:
+    radial-gradient(circle at top,rgba(255,255,255,0.2),transparent),
+    linear-gradient(135deg,#ff5f9e,#ff86b3,#ffb6c1);
+    min-height:100vh;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* floating hearts */
+.heart-float{
+    position:fixed;
+    font-size:22px;
+    animation:float 8s linear infinite;
+    opacity:0.7;
+}
+@keyframes float{
+    from{transform:translateY(100vh);}
+    to{transform:translateY(-10vh);}
+}
+
+.container{
+    max-width:820px;
+    margin:auto;
+    padding:40px 16px;
+    text-align:center;
+}
+
+h1{
+    font-family:'Dancing Script',cursive;
+    font-size:3.4em;
+    margin-bottom:10px;
+}
+h2{
+    font-weight:300;
+    margin-bottom:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:28px;
+    margin:25px 0;
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(30px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+button{
+    margin-top:15px;
+    padding:14px 32px;
+    font-size:16px;
+    border:none;
+    border-radius:40px;
+    cursor:pointer;
+    background:linear-gradient(135deg,#fff,#ffd1dc);
+    color:#ff2f6d;
+    font-weight:600;
+    box-shadow:0 8px 18px rgba(0,0,0,0.25);
+    transition:0.3s;
+}
+button:hover{
+    transform:scale(1.1);
+}
+
+.hidden{display:none;}
+
+.big-heart{
+    font-size:60px;
+    animation:pulse 1.4s infinite;
+}
+@keyframes pulse{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.3);}
+}
+
+footer{
+    margin-top:50px;
+    font-size:14px;
+    opacity:0.85;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Happy Rose Day 🌹</h1>
+    <h2>Saachi, this page holds my heart</h2>
+
+    <div class="card">
+        <p>
+            Saachi…<br><br>
+            Tum meri zindagi ka wo chapter ho<br>
+            jo kabhi close hi nahi hua.<br><br>
+            Hum saath nahi rahe,<br>
+            par meri feelings wahi ruk gayi hain — tum par.
+        </p>
+    </div>
+
+    <div class="card">
+        <p>
+            Main maanta hoon,<br>
+            main galat tha, main immature tha.<br><br>
+            Par aaj Rose Day pe main bas itna kehna chahta hoon —
+            <br><b>main ab tumhe khona afford nahi kar sakta.</b>
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="big-heart">❤️</div>
+        <p>
+            Ek chhota sa emotional game khelenge?<br>
+            Sirf dil se.
+        </p>
+        <button onclick="s1()">Start 🌹</button>
+    </div>
+
+    <div id="s1" class="card hidden">
+        <p>
+            Step 1 💭<br><br>
+            Kya kabhi tumne feel kiya<br>
+            ki main tumhe dil se chahta tha?
+        </p>
+        <button onclick="s2()">Haan 💕</button>
+        <button onclick="s2()">Shayad 🤍</button>
+    </div>
+
+    <div id="s2" class="card hidden">
+        <p>
+            Step 2 🌸<br><br>
+            Agar main kahun ki iss baar<br>
+            tumhari respect meri sabse badi priority hogi —
+            <br>kya ye tumhe thoda safe feel karata hai?
+        </p>
+        <button onclick="s3()">Haan 🌹</button>
+        <button onclick="s3()">Sochna padega 🌙</button>
+    </div>
+
+    <div id="s3" class="card hidden">
+        <div class="big-heart">💖</div>
+        <p>
+            Last sawal…<br><br>
+            Bina pressure ke,<br>
+            bina labels ke,<br>
+            kya hum sirf baat karke dekh sakte hain?
+        </p>
+        <button onclick="yes()">Shayad haan 💞</button>
+        <button onclick="no()">Abhi nahi 🌫️</button>
+    </div>
+
+    <div id="yesBox" class="card hidden">
+        <p>
+            Thank you Saachi 🌹<br><br>
+            Main perfect nahi hoon,<br>
+            par iss baar tumhe dil se sambhal ke rakhna chahta hoon.
+        </p>
+    </div>
+
+    <div id="noBox" class="card hidden">
+        <p>
+            Main tumhari choice samajhta hoon.<br><br>
+            Bas itna yaad rakhna —<br>
+            main aaj bhi tumhe respect ke saath chahta hoon.
+        </p>
+    </div>
+
+    <footer>
+        Made with love 🌹<br>
+        Someone who still waits
+    </footer>
+</div>
+
+<script>
+function s1(){document.getElementById("s1").classList.remove("hidden");}
+function s2(){document.getElementById("s2").classList.remove("hidden");}
+function s3(){document.getElementById("s3").classList.remove("hidden");}
+function yes(){document.getElementById("yesBox").classList.remove("hidden");}
+function no(){document.getElementById("noBox").classList.remove("hidden");}
+
+// floating hearts
+for(let i=0;i<25;i++){
+    let h=document.createElement("div");
+    h.className="heart-float";
+    h.innerHTML="❤️";
+    h.style.left=Math.random()*100+"vw";
+    h.style.animationDuration=6+Math.random()*6+"s";
+    document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
